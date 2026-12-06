@@ -2,7 +2,7 @@
 
 Parses a folder of blood-test PDF reports, pulls out a chosen set
 of lab values over time, and plots each one as a chart with the normal
-reference range overlaid. Tested only with[Synevo](www.synevo.ua) *.pdf files (in Ukrainian language). See [blood test names](test_names.txt) as an example of desired list of tracked blood test indicator.
+reference range overlaid. Tested only with [Synevo](www.synevo.ua) *.pdf files (in Ukrainian language). See [blood test names](test_names.txt) as an example of desired list of tracked blood test indicator.
 
 ## How it works (short version)
 
